@@ -5,7 +5,7 @@ Bilgisayarlı görü (*Computer Vision*) alanında nesne tespiti (**YOLO**, **DE
 Çalışmalarımı **[EVREN (`ssyz.org.tr`)](https://evren.ssyz.org.tr/users/u19979974710e)** platformunda geliştiriyor; açık ağırlık, veri seti ve canlı demoları **[Hugging Face (`@kenantabak`)](https://huggingface.co/kenantabak)** üzerinde, teknik makale serilerimi ise **[Dev.to (`@kenantabak`)](https://dev.to/kenantabak)** üzerinde paylaşıyorum.
 
 [![EVREN](https://img.shields.io/badge/EVREN-Profile-10B981?style=for-the-badge)](https://evren.ssyz.org.tr/users/u19979974710e)
-[![Hugging Face](https://img.shields.io/badge/Hugging_Face-31_Models_·_21_Datasets_·_4_Spaces-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)](https://huggingface.co/kenantabak)
+[![Hugging Face](https://img.shields.io/badge/Hugging_Face-33_Models_·_23_Datasets_·_4_Spaces-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)](https://huggingface.co/kenantabak)
 [![Dev.to](https://img.shields.io/badge/Dev.to-Technical_Series-0A0A0A?style=for-the-badge&logo=dev.to&logoColor=white)](https://dev.to/kenantabak)
 [![Live ONNX Demo](https://img.shields.io/badge/Live_Demo-Browser_ONNX-6366F1?style=for-the-badge)](https://huggingface.co/spaces/kenantabak/EVREN-Live-Object-Detection-Demo)
 
@@ -31,7 +31,7 @@ Bilgisayarlı görü (*Computer Vision*) alanında nesne tespiti (**YOLO**, **DE
 | **[evren-dual-verifier-auto-annotator](https://github.com/kenantabak/evren-dual-verifier-auto-annotator)** | İkili model uzlaşısı (IoU konsensüsü) ve eksik kutu tespitiyle yüksek kesinlikli etiket doğrulama kütüphanesi. | `Python` · `Pytest` · `CI` |
 | **[evren-yolo26-yolo11-training-suite](https://github.com/kenantabak/evren-yolo26-yolo11-training-suite)** | Trafik levhaları, İHA/hava görüntüleri, tıbbi radyoloji ve endüstriyel İSG sahnelerine özel YAML eğitim profilleri, `preflight` araçları ve COCO→YOLO bölücü. | `YOLO` · `YAML` · `Pytest` |
 | **[evren-turkish-cv-datasets-catalog](https://github.com/kenantabak/evren-turkish-cv-datasets-catalog)** | EVREN üzerinde hazırlanmış **444** açık kaynaklı (`CC-BY-4.0`) bilgisayarlı görü veri setinin indeksi, arama CLI'ı ve keşif defteri. | `Pandas` · `Parquet` · `CLI` |
-| **[evren-yolo26-83-models-benchmark](https://github.com/kenantabak/evren-yolo26-83-models-benchmark)** | Farklı sektörlerde eğitilen **251+** modelin mimari, çözünürlük ve `mAP@50` / `mAP@50-95` / `F1` karşılaştırma verileri. | `Python` · `Jupyter` · `JSON/CSV` |
+| **[evren-yolo26-83-models-benchmark](https://github.com/kenantabak/evren-yolo26-83-models-benchmark)** | Farklı sektörlerde eğitilen **252+** modelin mimari, çözünürlük ve `mAP@50` / `mAP@50-95` / `F1` karşılaştırma verileri. | `Python` · `Jupyter` · `JSON/CSV` |
 
 ---
 
